@@ -61,7 +61,7 @@ jobs:
           npm test -- --runInBand
 
       - name: Análisis SonarQube Cloud
-        uses: SonarSource/sonarqube-scan-action@v6
+        uses: SonarSource/sonarqube-scan-action@v8
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
         with:
