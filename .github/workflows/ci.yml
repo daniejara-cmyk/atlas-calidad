@@ -128,14 +128,14 @@ jobs:
           password: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Construir y publicar imagen Backend
-        uses: docker/build-push-action@v5
+        uses: docker/build-push-action@v7
         with:
           context: ./BACKEND
           push: true
           tags: ghcr.io/${{ github.repository }}/atlas-backend:latest
 
       - name: Construir y publicar imagen Frontend
-        uses: docker/build-push-action@v5
+        uses: docker/build-push-action@v7
         with:
           context: ./FRONTEND
           push: true
